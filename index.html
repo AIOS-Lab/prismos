@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIOS Prism | The Liquid AI Director</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Cloudflare Turnstile (Anti-Bot) -->
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <svg width="28" height="28" viewBox="0 0 24 24" style="margin-right: 8px;">
+                    <defs>
+                        <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stopColor="#3b82f6" />
+                            <stop offset="100%" stopColor="#f97316" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="12,2 22,20 2,20" fill="none" stroke="url(#iconGradient)" stroke-width="2" />
+                </svg>
+                AIOS<span>Prism</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#features" class="nav-link">特性</a>
+                <a href="#demo" class="nav-link">演示</a>
+                <a href="#specs" class="nav-link">技术规格</a>
+                <a href="mailto:Admin@prismios.org" class="nav-link">联系我们</a>
+            </nav>
+            <a href="#waitlist" class="btn-cta-sm">申请内测</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-glow">
+            <div class="glow-blue"></div>
+            <div class="glow-orange"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="badge">AIOS System v3.3 Ready</div>
+            <h1 class="hero-title">
+                <span class="text-gradient">AI 导演</span><br>
+                为你折射无限可能
+            </h1>
+            <p class="hero-subtitle">
+                告别时间轴。基于 "Code as Truth" 哲学构建的下一代视频生产 IDE。<br>
+                给我一个 Idea，还你无数个平行世界.
+            </p>
+            <div class="hero-actions">
+                <a href="#demo" class="btn-primary">观看演示</a>
+                <a href="https://github.com/lover-shadow/prismos" class="btn-secondary" target="_blank">查看源码</a>
+            </div>
+        </div>
+
+        <!-- App Console Preview -->
+        <div class="container app-preview-container">
+            <div class="app-window">
+                <div class="window-header">
+                    <div class="traffic-lights">
+                        <div class="light red"></div>
+                        <div class="light yellow"></div>
+                        <div class="light green"></div>
+                    </div>
+                    <div class="window-title">AIOS Prism Director Console — v2.0.0</div>
+                </div>
+                <div class="app-content">
+                    <!-- Placeholder for Screenshot - We will upload this via Git -->
+                    <!-- Ideally we use an <img> tag here once we have the file relative path -->
+                    <img src="assets/img/screenshot.png" alt="AIOS Prism Interface" class="app-screenshot"
+                        onerror="this.style.display='none'; this.parentElement.style.background='#1e293b'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">不仅仅是剪辑工具<br><span class="text-gradient">而是视频工程学</span></h2>
+            </div>
+
+            <div class="grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3 class="feature-title">Sentence Mode</h3>
+                    <p class="feature-desc">
+                        精确到句子的控制粒度。我们将视频拆解为语义单元，让每一个镜头都严格服从于叙事逻辑。
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">AI Director</h3>
+                    <p class="feature-desc">
+                        内置 LLM 导演引擎。自动分析文案情感，匹配最佳的视觉风格与背景音乐，无需人工干预。
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🌌</div>
+                    <h3 class="feature-title">Multi-Verse</h3>
+                    <p class="feature-desc">
+                        平行宇宙采样技术。一次指令，并发生成多个剪辑变体 (Director's Cut)，探索灵感的不同切面。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section id="specs" class="features" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">构建于现代技术栈<br><span class="text-gradient">Under the Hood</span></h2>
+            </div>
+
+            <div class="glass-panel"
+                style="padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center;">
+                <!-- Stack Item 1 -->
+                <div class="tech-item">
+                    <div style="font-size: 2rem; margin-bottom: 15px;">⚛️</div>
+                    <h4 style="font-weight: 600; margin-bottom: 8px;">React 19</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">最新的并发渲染引擎，极致流畅的交互体验。</p>
+                </div>
+                <!-- Stack Item 2 -->
+                <div class="tech-item">
+                    <div style="font-size: 2rem; margin-bottom: 15px;">🎬</div>
+                    <h4 style="font-weight: 600; margin-bottom: 8px;">Remotion 4.0</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Code-driven 视频合成核心，像素级帧控制。</p>
+                </div>
+                <!-- Stack Item 3 -->
+                <div class="tech-item">
+                    <div style="font-size: 2rem; margin-bottom: 15px;">🎨</div>
+                    <h4 style="font-weight: 600; margin-bottom: 8px;">Tailwind v4</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">原子化 CSS 引擎，构建液态响应式布局。</p>
+                </div>
+                <!-- Stack Item 4 -->
+                <div class="tech-item">
+                    <div style="font-size: 2rem; margin-bottom: 15px;">⚡</div>
+                    <h4 style="font-weight: 600; margin-bottom: 8px;">Vite</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">下一代前端构建工具，毫秒级热更新。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist / AI Chat Placeholder -->
+    <section id="waitlist" class="features" style="background: rgba(255,255,255,0.02);">
+        <div class="container" style="text-align: center; max-width: 600px;">
+            <h2 class="section-title">加入等待名单</h2>
+            <p class="hero-subtitle">我们正在逐步开放测试名额。留下您的邮箱，成为第一批 AI 导演。</p>
+
+            <div class="glass-panel" style="padding: 40px; text-align: left; margin-top: 30px;">
+                <!-- Turnstile Widget -->
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAAAxxxxxxxxx" data-theme="dark"></div>
+
+                <form onsubmit="event.preventDefault(); alert('感谢申请！我们将通过 Admin@prismios.org 与您联系。');"
+                    style="margin-top: 20px;">
+                    <div style="margin-bottom: 15px;">
+                        <input type="email" placeholder="输入您的邮箱..." required
+                            style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.3); color: white;">
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">提交申请</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="brand" style="font-size: 1rem;">AIOS<span>Prism</span></div>
+            <div class="footer-copy">
+                &copy; 2026 AIOS Foundation. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+/* AIOS Prism Design System - Extracted from WebApp */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Background Gradient */
+  --gradient-bg: linear-gradient(180deg, #0f172a 0%, #020617 50%, #000000 100%);
+
+  /* Surface Colors - More Transparent for Glow Bleed */
+  --glass-bg: rgba(15, 23, 42, 0.4);
+  --glass-border: rgba(148, 163, 184, 0.15);
+  --glass-hover: rgba(30, 41, 59, 0.5);
+  --glass-active: rgba(59, 130, 246, 0.2);
+
+  /* Card Surfaces - Semi-transparent */
+  --surface-dark: rgba(15, 23, 42, 0.6);
+  --surface-card: rgba(20, 30, 50, 0.35);
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Accents */
+  --accent-blue: #3b82f6;
+  --accent-blue-hover: #2563eb;
+  --accent-orange: #f97316;
+  --accent-cyan: #06b6d4;
+  --accent-success: #22c55e;
+
+  /* Visual Types */
+  --visual-stock: #ef4444;
+  --visual-canvas: #3b82f6;
+  --visual-ai: #a855f7;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition: 200ms ease;
+  
+  /* Layout */
+  --header-height: 60px;
+  --max-width: 1200px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  margin: 0;
+}
