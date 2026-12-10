@@ -1,6 +1,6 @@
 # AIOS Prism | The Liquid AI Director
 
-![AIOS Prism](https://gh-card.dev/repos/lover-shadow/prismos.svg)
+![AIOS Prism](https://gh-card.dev/repos/AIOS-Lab/prismos.svg)
 
 AIOS Prism 是基于 "Code as Truth" 哲学构建的下一代视频生产 IDE。
 
